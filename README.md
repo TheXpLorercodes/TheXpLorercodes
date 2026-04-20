@@ -1,5 +1,9 @@
 # 💫 About Me:
-I'm currently working on full stack web apps<br>I'm studying frameworks<br>I'm looking to dive into the backend of every tech and apps<br>I'm very interested in space science
+🚀 Full Stack Developer | Space tech enthusiast
+🔭 Building Astride — a real-time space exploration platform
+⚡ Stack: Next.js · React · Node.js · Python · Supabase · Three.js
+🌐 astride-web.vercel.app
+📫 adithespace@gmail.com
 
 
 ## 🌐 Socials:
