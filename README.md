@@ -1,9 +1,5 @@
 # 💫 About Me:
-🚀 Full Stack Developer | Space tech enthusiast
-🔭 Building Astride — a real-time space exploration platform
-⚡ Stack: Next.js · React · Node.js · Python · Supabase · Three.js
-🌐 astride-web.vercel.app
-📫 adithespace@gmail.com
+🚀 Full Stack Developer | Space tech enthusiast<br>🔭 Building Astride — a real-time space exploration platform<br>⚡ Stack: Next.js · React · Node.js · Python · Supabase · Three.js<br>📫 adithespace@gmail.com
 
 
 ## 🌐 Socials:
