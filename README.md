@@ -6,7 +6,7 @@ Computer Science graduate interested in turning data into meaningful insights an
 
 - 📊 Working with **Python, SQL, Excel and Power BI** for data analysis and visualization.
 - 🚀 Built **[Astride](https://github.com/TheXpLorercodes/Astride-web)**, a space exploration platform.
-- Built **[Olist Data Analysis](https://github.com/TheXpLorercodes/olist-market-logistics-intelligence)**, a space exploration platform.
+- Built **[Olist Data Analysis](https://github.com/TheXpLorercodes/olist-market-logistics-intelligence)**, a data analysis with business solutions project.
 - 💻 Background in full-stack development, backend systems and AI-powered applications.
 - 🧠 Interested in data engineering, space technology and practical applications of AI.
 - 📫 Reach me at: **adithespace@gmail.com**
