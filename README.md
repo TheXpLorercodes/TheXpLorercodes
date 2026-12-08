@@ -68,23 +68,41 @@ Computer Science graduate interested in turning data into meaningful insights an
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
-### [Astride – Space Exploration Platform](https://github.com/TheXpLorercodes/Astride-web)
+### 1. Astride — Space Exploration Platform
+[![Astride](https://img.shields.io/badge/Explore_Project-GitHub-black?style=flat&logo=github)](https://github.com/TheXpLorercodes/Astride-web)
 
-An interactive space exploration platform bringing astronomical information, space events, celestial discoveries and real-time tracking into one place.
+An interactive space exploration platform that brings astronomical discoveries, celestial objects, space events and real-time tracking into one experience.
 
-**Technologies:** React, Next.js, TypeScript, Supabase, Three.js and APIs.
+**Tech Stack:** Next.js, React, TypeScript, Supabase, Three.js, REST APIs.
+
+**Highlights:**
+- Integrated live astronomical APIs.
+- Interactive celestial object exploration.
+- ISS tracking and space event discovery.
+- Search and filtering across astronomical data.
+
+### 2. Olist Market Logistics Intelligence — Data Analytics
+
+An end-to-end e-commerce analytics project investigating regional differences in customer spending, shipping costs, delivery performance and customer satisfaction using the Brazilian Olist marketplace dataset.
+
+**Tech Stack:** Python, PostgreSQL, SQL, Power BI, Excel.
+
+**Highlights:**
+- Compared regional e-commerce performance across Brazilian states.
+- Investigated freight costs, delivery distances and delivery delays.
+- Identified product mix as a major contributor to regional price differences.
+- Analyzed the relationship between delivery delays and customer reviews.
+- Developed business recommendations for logistics optimization and regional growth.
 
 ---
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=TheXpLorercodes&show_icons=true&theme=github_dark&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=TheXpLorercodes&show_icons=true&theme=github_dark&hide_border=true&cache_seconds=86400)
 
-![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=TheXpLorercodes&theme=github-dark-blue&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TheXpLorercodes&layout=compact&theme=github_dark&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TheXpLorercodes&layout=compact&theme=github_dark&hide_border=true&cache_seconds=86400)
 
 ---
 
