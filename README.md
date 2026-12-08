@@ -5,7 +5,8 @@
 Computer Science graduate interested in turning data into meaningful insights and building technology-driven solutions.
 
 - 📊 Working with **Python, SQL, Excel and Power BI** for data analysis and visualization.
-- 🚀 Building **[Astride](https://github.com/TheXpLorercodes/Astride-web)**, a space exploration platform.
+- 🚀 Built **[Astride](https://github.com/TheXpLorercodes/Astride-web)**, a space exploration platform.
+- Built **[Olist Data Analysis](https://github.com/TheXpLorercodes/olist-market-logistics-intelligence)**, a space exploration platform.
 - 💻 Background in full-stack development, backend systems and AI-powered applications.
 - 🧠 Interested in data engineering, space technology and practical applications of AI.
 - 📫 Reach me at: **adithespace@gmail.com**
@@ -84,6 +85,7 @@ An interactive space exploration platform that brings astronomical discoveries, 
 - Search and filtering across astronomical data.
 
 ### 2. Olist Market Logistics Intelligence — Data Analytics
+[![Olist Data Analysis](https://img.shields.io/badge/Explore_Project-GitHub-black?style=flat&logo=github)](https://github.com/TheXpLorercodes/olist-market-logistics-intelligence)
 
 An end-to-end e-commerce analytics project investigating regional differences in customer spending, shipping costs, delivery performance and customer satisfaction using the Brazilian Olist marketplace dataset.
 
